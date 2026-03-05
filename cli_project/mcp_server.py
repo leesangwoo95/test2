@@ -10,6 +10,7 @@ docs = {
     "outlook.pdf": "This document presents the projected future performance of the system.",
     "plan.md": "The plan outlines the steps for the project's implementation.",
     "spec.txt": "These specifications define the technical requirements for the equipment.",
+    "test.txt": "this is a test file.",
 }
 
 # TODO: Write a tool to read a doc
